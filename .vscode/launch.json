@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    
+
+    {
+      "type": "java",
+      "name": "Run CCRM (Default)",
+      "request": "launch",
+      "mainClass": "edu.ccrm.cli.MainMenu",
+      "projectName": "${workspaceFolderBasename}"
+    },
+    {
+      "type": "java",
+      "name": "Run CCRM with Assertions and Custom Data",
+      "request": "launch",
+      "mainClass": "edu.ccrm.cli.MainMenu",
+      "projectName": "${workspaceFolderBasename}",
+      "vmArgs": "-ea -Ddata.folder=./custom-data"
+    }
+  ]
+}
